@@ -1,7 +1,7 @@
 {
-  "versionCode": 38,
-  "versionName": "2.9.6",
-  "notes": "启动提速：不再等控制连接检查（Shizuku 绑定最长 9 秒 + root 探针）才开干，循环和悬浮层立刻起，后台并行连；连接期间状态写「正在连接控制权限…」。前台包名检测记住上次成功的 dumpsys 命令并优先用它，不再每次从头试几条。模型实测只需 1.5~2.2 秒，不是模型慢。",
-  "apkUrl": "https://aka.doubaocdn.com/s/z92I5hg6vL",
+  "versionCode": 39,
+  "versionName": "2.9.7",
+  "notes": "不再在目标周围乱扫点：落点附近局部变化（≥10%）就算点中，不再只看整屏 2%；扫点加 15 秒冷却且每次最多扫 4 下；抓帧 1.2 秒没新画面直接停止扫点并提示。",
+  "apkUrl": "https://aka.doubaocdn.com/s/bo9GVzZHej",
   "force": false
 }
