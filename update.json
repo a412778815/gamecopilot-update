@@ -1,7 +1,7 @@
 {
-  "versionCode": 47,
-  "versionName": "2.13.1",
-  "notes": "认地图以截图标题为准：界面名照抄窗口/顶部标题字，不能拿页签（如东海湾蜃境）当当前地图；走错图就退回主界面从任务栏【点击前往】重新进。另外 screenshot 超过 2.5 秒没更新时会在给模型的反馈和日志里明说「这张是 X 秒前的旧帧，先核对再动」。",
-  "apkUrl": "https://aka.doubaocdn.com/s/yVSQjXGY5k",
+  "versionCode": 48,
+  "versionName": "2.14.0",
+  "notes": "识别提速：系统提示加了【省时要求】（reasoning 只写 2~3 句、不超过 80 字），实测单步从 5.5 秒降到 2.4~2.8 秒，识别结果不受影响；另点完不再多跑一次前台包名查询、最小间隔 500→300ms。",
+  "apkUrl": "https://aka.doubaocdn.com/s/sfvZCg9UCs",
   "force": false
 }
