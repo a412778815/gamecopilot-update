@@ -1,9 +1,9 @@
 {
-  "versionCode": 30,
-  "versionName": "2.8.4",
-  "notes": "1. 继续修「无法确认前台应用」：2.8.3 新增的 activity 兜底虽拿到了输出，但解析器只认 mCurrentFocus / mFocusedApp 两种字段，白搭。现在解析器不强求字段名——整段输出里第一个「包名/」就是前台包，topResumedActivity、mResumedActivity 行都能认。
-2. 优先级保持：mCurrentFocus > mFocusedApp > 其他字段；mCurrentFocus=null 时不下结论等下一帧；android/ 系统条目不会误当前台。
-3. 日志改成「读不到前台应用，各命令结果：…」，能直接看出是权限没连还是字段变了。",
-  "apkUrl": "https://aka.doubaocdn.com/s/i5aIlgnkrD",
+  "versionCode": 31,
+  "versionName": "2.8.5",
+  "notes": "1. 前台识别再多一条兜底：dumpsys activity activities 里任何 ResumedActivity 行（含老格式 ResumedActivity: ）都认。
+2. 待命提示改成能直接排查的说法：无法确认前台应用时，提示去「日志」页看「读不到前台应用」那一行。
+3. 适用于真机跑游戏时仍报「无法确认前台应用」的情况。",
+  "apkUrl": "https://aka.doubaocdn.com/s/GOmJBVU2ED",
   "force": false
 }
