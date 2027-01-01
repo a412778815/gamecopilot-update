@@ -1,7 +1,7 @@
 {
-  "versionCode": 48,
-  "versionName": "2.14.0",
-  "notes": "识别提速：系统提示加了【省时要求】（reasoning 只写 2~3 句、不超过 80 字），实测单步从 5.5 秒降到 2.4~2.8 秒，识别结果不受影响；另点完不再多跑一次前台包名查询、最小间隔 500→300ms。",
-  "apkUrl": "https://aka.doubaocdn.com/s/sfvZCg9UCs",
+  "versionCode": 49,
+  "versionName": "2.15.0",
+  "notes": "点偏了会自己放大复核：上一步没点中时，下一步附一张落点周边放大图，让模型在放大图里重新指中心（坐标自动换算回全屏）；提示词要求坐标落在图标/头像正中心、不点文字边缘。",
+  "apkUrl": "https://aka.doubaocdn.com/s/TxzBq1Tlgn",
   "force": false
 }
