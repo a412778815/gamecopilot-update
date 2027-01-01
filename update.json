@@ -1,7 +1,7 @@
 {
-  "versionCode": 42,
-  "versionName": "2.11.0",
-  "notes": "悬浮条改成三行：步数下面多一行「当前任务」（有打法显示目标、没有显示任务开头），点任务行或新增的「任务」按钮会弹出输入面板：能打字、能说话（系统语音识别），发出去立刻换这一轮的任务，不中断、不清记忆。开始操作时会顺带要一次麦克风权限，不给也能打字。",
-  "apkUrl": "https://aka.doubaocdn.com/s/VrvJN6UvCa",
+  "versionCode": 43,
+  "versionName": "2.12.0",
+  "notes": "不许退出游戏、不许开聊天/好友：提示词把 home、连按 back、好友/聊天/频道/设置/退出游戏列为硬禁，back 只允许关一层游戏内弹窗且不能连按；程序也会拦下 home 和连按 back，若是刚按的那下把游戏切走了，自动把游戏拉回前台。",
+  "apkUrl": "https://aka.doubaocdn.com/s/godNHVSVnD",
   "force": false
 }
