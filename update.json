@@ -1,0 +1,7 @@
+{
+  "versionCode": 25,
+  "versionName": "2.7.5",
+  "notes": "1. 修长跑崩溃：root 通路每次注入泄漏 3 个文件描述符，跑到几百步就把进程 fd 用光——现在无论成功失败都关流并回收进程。\n2. 前台包名查询从每 5 秒改成每 10 秒，少一半 dumpsys 进程。\n3. 崩溃取证升级：crash.txt 带步数/堆占用/最后 40 行日志；新增每 10 步落盘的会话心跳 step.txt，被系统直接杀掉也能看出跑到第几步。\n4. 新增“检查更新”：主界面 ⑦ 版本更新，一键比对版本并去下载。",
+  "apkUrl": "https://aka.doubaocdn.com/s/EEtQoNgs7R",
+  "force": false
+}
