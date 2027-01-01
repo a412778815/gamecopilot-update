@@ -1,10 +1,9 @@
 {
-  "versionCode": 29,
-  "versionName": "2.8.3",
-  "notes": "1. 修「无法确认前台应用，请检查控制权限」卡死：原来只认 dumpsys window 的 mCurrentFocus 一个字段，国产 ROM 字段不同就永远读不到包名。现在四条来源逐个兑底（window / window displays / window windows / activity activities）。
-2. 读不到包名时把命令原始输出写进日志，能一眼看出是权限没连还是系统字段变了。
-3. 读不到包名但你已在设置里填了目标游戏包名时，按目标包名继续，并在日志留一行告警。
-4. 无目标包名时提示改成「请在设置里填目标游戏包名，或检查 Shizuku 是否在运行」，不再只说“检查控制权限”。",
-  "apkUrl": "https://aka.doubaocdn.com/s/d303CUXYyz",
+  "versionCode": 30,
+  "versionName": "2.8.4",
+  "notes": "1. 继续修「无法确认前台应用」：上版新增的 activity 兜底那条虽然拿到了输出，但解析器只认 mCurrentFocus/mFocusedApp 两种字段，白搭。现在解析器不强求字段名——整段输出里第一个「包名/」就是前台包，topResumedActivity、mResumedActivity、ACTIVITY 行都能认。
+2. 优先级保持：mCurrentFocus > mFocusedApp > 其他字段；mCurrentFocus=null 时不下结论等下一帧；android/ 系统条目不会误当前台。
+3. 日志里改成「读不到前台应用，各命令结果：…」，能直接看出是权限没连还是字段变了。",
+  "apkUrl": "https://aka.doubaocdn.com/s/p1cpHP5Vad",
   "force": false
 }
