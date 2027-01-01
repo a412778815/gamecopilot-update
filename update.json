@@ -1,7 +1,7 @@
 {
-  "versionCode": 37,
-  "versionName": "2.9.5",
-  "notes": "不缩图，原图直发：2400×1080 就发 2400×1080（长边上限 2400，质量 86）。图是内存里抓帧直接上传，不落盘不下载。实测跟 1920 时一样快（约 1.7 秒）。",
-  "apkUrl": "https://aka.doubaocdn.com/s/ULJD28jZMg",
+  "versionCode": 38,
+  "versionName": "2.9.6",
+  "notes": "启动提速：不再等控制连接检查（Shizuku 绑定最长 9 秒 + root 探针）才开干，循环和悬浮层立刻起，后台并行连；连接期间状态写「正在连接控制权限…」。前台包名检测记住上次成功的 dumpsys 命令并优先用它，不再每次从头试几条。模型实测只需 1.5~2.2 秒，不是模型慢。",
+  "apkUrl": "https://aka.doubaocdn.com/s/z92I5hg6vL",
   "force": false
 }
