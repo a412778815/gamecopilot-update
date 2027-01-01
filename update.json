@@ -1,7 +1,7 @@
 {
   "versionCode": 26,
   "versionName": "2.7.6-test",
-  "notes": "测试记录：用来验证"发现新版本"弹窗和"去下载"按钮（验证后改回 2.7.5）。",
+  "notes": "测试记录：用来验证「发现新版本」弹窗和「去下载」按钮（验证完改回 2.7.5）。",
   "apkUrl": "https://aka.doubaocdn.com/s/gdKREbhvfy",
   "force": false
 }
