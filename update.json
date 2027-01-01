@@ -1,7 +1,7 @@
 {
-  "versionCode": 36,
-  "versionName": "2.9.4",
-  "notes": "截图图再放大一档，看清了再动手：发图长边 1440 → 1920（横屏游戏 1920×864、竖屏 864×1920），JPEG 质量 78 → 85。实测返回只要 1.5 秒，没变慢。",
-  "apkUrl": "https://aka.doubaocdn.com/s/XQDSNXhyAv",
+  "versionCode": 37,
+  "versionName": "2.9.5",
+  "notes": "不缩图，原图直发：2400×1080 就发 2400×1080（长边上限 2400，质量 86）。图是内存里抓帧直接上传，不落盘不下载。实测跟 1920 时一样快（约 1.7 秒）。",
+  "apkUrl": "https://aka.doubaocdn.com/s/ULJD28jZMg",
   "force": false
 }
