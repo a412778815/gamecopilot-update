@@ -1,7 +1,7 @@
 {
-  "versionCode": 44,
-  "versionName": "2.12.1",
-  "notes": "游戏底部那排功能图标（活动/福利/包裹/好友…）整条列为禁点；底部冒出的活动/福利横幅只点关闭，已点开的点右上角 × 关掉再接着做任务。悬浮条固定在左上角，App 本身不画任何底部界面。",
-  "apkUrl": "https://aka.doubaocdn.com/s/rsUaiYPYp4",
+  "versionCode": 45,
+  "versionName": "2.12.2",
+  "notes": "右下角「任务」图标也列为禁点：任务内容看右侧任务追踪标就行，不用点开任务面板；已点开的点右上角 ×/关闭/收起 关掉再接着做任务。",
+  "apkUrl": "https://aka.doubaocdn.com/s/5nVUWrJugy",
   "force": false
 }
