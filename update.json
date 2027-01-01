@@ -1,7 +1,7 @@
 {
-  "versionCode": 35,
-  "versionName": "2.9.3",
-  "notes": "提示词补「绝不空转」：任务没做完每步必须往前走，不许 wait 发呆、不许 ask 推回用户、不许乱 done；看不懂画面时按阶梗直接试（点确定/继续/点击前往/领取/投喂/寻宝 → 点弹窗或屏幕中央 → 返回关一层 → 滑一下换视角）。连续没变化时该帧禁止 wait/done/ask，必须给出一个动作。",
-  "apkUrl": "https://aka.doubaocdn.com/s/vC29cd7Eky",
+  "versionCode": 36,
+  "versionName": "2.9.4",
+  "notes": "截图图再放大一档，看清了再动手：发图长边 1440 → 1920（横屏游戏 1920×864、竖屏 864×1920），JPEG 质量 78 → 85。实测返回只要 1.5 秒，没变慢。",
+  "apkUrl": "https://aka.doubaocdn.com/s/XQDSNXhyAv",
   "force": false
 }
