@@ -1,7 +1,7 @@
 {
-  "versionCode": 46,
-  "versionName": "2.13.0",
-  "notes": "先认界面再动手：每步先报 ui（现在是什么界面），提示词新增先用“界面地图”（大地图/战斗/结算/秘境降妖地图/投喂灵兽/寻宝/聊天/好友/活动/任务面板/桌面…各自该干什么、绝不干什么）；误开了聊天/活动/任务面板等界面时，下一步会硬警告只许点 × 关掉；日志新增「界面：xxx」。",
-  "apkUrl": "https://aka.doubaocdn.com/s/Bvl9mN8uqh",
+  "versionCode": 47,
+  "versionName": "2.13.1",
+  "notes": "认地图以截图标题为准：界面名照抄窗口/顶部标题字，不能拿页签（如东海湾蜃境）当当前地图；走错图就退回主界面从任务栏【点击前往】重新进。另外 screenshot 超过 2.5 秒没更新时会在给模型的反馈和日志里明说「这张是 X 秒前的旧帧，先核对再动」。",
+  "apkUrl": "https://aka.doubaocdn.com/s/yVSQjXGY5k",
   "force": false
 }
