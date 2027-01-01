@@ -1,7 +1,7 @@
 {
-  "versionCode": 49,
-  "versionName": "2.15.0",
-  "notes": "点偏了会自己放大复核：上一步没点中时，下一步附一张落点周边放大图，让模型在放大图里重新指中心（坐标自动换算回全屏）；提示词要求坐标落在图标/头像正中心、不点文字边缘。",
-  "apkUrl": "https://aka.doubaocdn.com/s/TxzBq1Tlgn",
+  "versionCode": 50,
+  "versionName": "2.15.1",
+  "notes": "合入 GPT 改造：新增「快速识别」（默认开，短提示+1280/1920 自适应图幅+关思考，单次最多等 18 秒），请求过程显示「正在识别 · N 秒」，旧帧/切走前台/换任务时的回答直接丢弃，全黑或卡帧自动结束；关掉设置里的「快速识别」即回完整提示+精细图（需更多思考时选它）。",
+  "apkUrl": "https://aka.doubaocdn.com/s/M2VE5M1rRz",
   "force": false
 }
