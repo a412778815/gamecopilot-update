@@ -1,9 +1,7 @@
 {
-  "versionCode": 31,
-  "versionName": "2.8.5",
-  "notes": "1. 前台识别再多一条兜底：dumpsys activity activities 里任何 ResumedActivity 行（含老格式 ResumedActivity: ）都认。
-2. 待命提示改成能直接排查的说法：无法确认前台应用时，提示去「日志」页看「读不到前台应用」那一行。
-3. 适用于真机跑游戏时仍报「无法确认前台应用」的情况。",
-  "apkUrl": "https://aka.doubaocdn.com/s/GOmJBVU2ED",
+  "versionCode": 32,
+  "versionName": "2.9.0",
+  "notes": "1. 默认开深度思考（极速模式关掉）：每步先读屏幕上的字、按攻略想清楚再动手，日志里能看到「思考：」一行。\n2. 横屏游戏截图不再被压成 720×324，改按长边 1440 出图，字能看清了。\n3. 星辰之路重写攻略：打完战斗必须先把「灵兽探索→投喂→开启寻宝→领奖→继续闯关」走完，不许再去点任务栏；配方写清楚。\n4. 战斗不许点「自动/自动战斗」，每回合手动选技能→选目标。",
+  "apkUrl": "https://aka.doubaocdn.com/s/7UCULyXDg8",
   "force": false
 }
