@@ -1,7 +1,7 @@
 {
-  "versionCode": 41,
-  "versionName": "2.10.1",
-  "notes": "彻底取消扫点：不再在目标周围乱点、不再有 15 秒冷却，也不再自动改标定偏移。点不中只在提示里告诉模型「几乎没变化」让它按新截图重新选。设置页「连续未命中时自动定位」开关也删了。",
-  "apkUrl": "https://aka.doubaocdn.com/s/x6usCYfr2i",
+  "versionCode": 42,
+  "versionName": "2.11.0",
+  "notes": "悬浮条改成三行：步数下面多一行「当前任务」（有打法显示目标、没有显示任务开头），点任务行或新增的「任务」按钮会弹出输入面板：能打字、能说话（系统语音识别），发出去立刻换这一轮的任务，不中断、不清记忆。开始操作时会顺带要一次麦克风权限，不给也能打字。",
+  "apkUrl": "https://aka.doubaocdn.com/s/VrvJN6UvCa",
   "force": false
 }
