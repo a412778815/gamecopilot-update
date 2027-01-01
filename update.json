@@ -1,7 +1,7 @@
 {
-  "versionCode": 43,
-  "versionName": "2.12.0",
-  "notes": "不许退出游戏、不许开聊天/好友：提示词把 home、连按 back、好友/聊天/频道/设置/退出游戏列为硬禁，back 只允许关一层游戏内弹窗且不能连按；程序也会拦下 home 和连按 back，若是刚按的那下把游戏切走了，自动把游戏拉回前台。",
-  "apkUrl": "https://aka.doubaocdn.com/s/godNHVSVnD",
+  "versionCode": 44,
+  "versionName": "2.12.1",
+  "notes": "游戏底部那排功能图标（活动/福利/包裹/好友…）整条列为禁点；底部冒出的活动/福利横幅只点关闭，已点开的点右上角 × 关掉再接着做任务。悬浮条固定在左上角，App 本身不画任何底部界面。",
+  "apkUrl": "https://aka.doubaocdn.com/s/rsUaiYPYp4",
   "force": false
 }
